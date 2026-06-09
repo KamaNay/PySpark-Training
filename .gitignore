@@ -1,0 +1,15 @@
+# 1. Ambientes Virtuais
+venv/
+
+# 2. Pastas de Dados (Big Data não vai para o GitHub)
+data/raw/
+data/processed/
+avg_fare/
+
+# 3. Caches do Python e do Jupyter Notebook
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# 4. Configurações locais da IDE
+.vscode/

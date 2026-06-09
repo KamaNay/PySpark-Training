@@ -32,7 +32,7 @@ git clone [https://github.com/SEU-USUARIO/nome-do-repositorio.git](https://githu
 
 2. Instale as dependências listadas no requirements.txt:
 ```bash
-pip install pyspark jupyter
+pip install -r requirements.txt
 ```
 
 3. Execute o script de ETL para gerar a camada Processed:
